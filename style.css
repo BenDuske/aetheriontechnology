@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Aetherion Technology - shared stylesheet (index.html and about.html)
+   CMPA 3301 Project 03
+
+   Palette (navy / teal / cyan on a light background)
+     #F4F6F9  page background      #0A2540  navy (headings, header)
+     #334155  slate (body text)    #0E7490  teal (links, subheads)
+     #0891B2  cyan (accents)       #FFFFFF  white (cards, header text)
+   Link and body colors meet WCAG AA contrast on the backgrounds used.
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F4F6F9;
+  color: #334155;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Skip link: visible only when focused by keyboard */
+.skip-link {
+  background-color: #0A2540;
+  color: #FFFFFF;
+  left: 0.5rem;
+  padding: 0.5rem 1rem;
+  position: absolute;
+  top: -4rem;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* Header and navigation */
+.site-header {
+  align-items: center;
+  background-color: #0A2540;
+  border-bottom: 4px solid #0891B2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+}
+
+.brand {
+  color: #FFFFFF;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.nav-list {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  border-bottom: 2px solid transparent;
+  color: #FFFFFF;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  padding: 0.25rem 0;
+  text-decoration: none;
+}
+
+.nav-list a:hover,
+.nav-list a[aria-current="page"] {
+  border-bottom-color: #22D3EE;
+}
+
+/* Main content */
+main {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 2rem 1.5rem;
+}
+
+h1 {
+  color: #0A2540;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  border-bottom: 2px solid #0891B2;
+  color: #0E7490;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.4rem;
+}
+
+h3 {
+  color: #0A2540;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 1.5rem 0 0.5rem;
+}
+
+p {
+  margin: 0 0 1.25rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  color: #0E7490;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.35rem;
+  font-weight: bold;
+}
+
+/* Links */
+a {
+  color: #0E7490;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #0A2540;
+  text-decoration: underline;
+}
+
+a:focus-visible,
+.button:focus-visible {
+  outline: 3px solid #0A2540;
+  outline-offset: 3px;
+}
+
+/* Call-to-action link styled as a button */
+.button {
+  background-color: #0E7490;
+  border-radius: 6px;
+  color: #FFFFFF;
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0.75rem 1.25rem;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #0A2540;
+  color: #FFFFFF;
+}
+
+/* Focus-area cards on the home page */
+.card-list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-top: 4px solid #0891B2;
+  border-radius: 6px;
+  margin: 0;
+  padding: 1rem 1.25rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #0A2540;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  margin-top: 3rem;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  main {
+    padding: 1.5rem 1rem;
+  }
+}
